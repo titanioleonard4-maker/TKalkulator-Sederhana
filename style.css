@@ -1,0 +1,78 @@
+
+*{
+    /* jadi lebih mepet */
+    margin: 0;
+    /* kotak jadi lebih tipis, awalnya kotak gede */
+    padding: 0;
+    /* elemen tetap berukuran 300px total, dan kontennya akan otomatis menyesuaikan agar muat di dalamnya. */
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.judul {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #357ABD;; /* kamu bisa ganti sesuai tema */
+  font-family: 'Lucida Sans', sans-serif;
+}
+
+body{
+    /* Properti CSS height: 100vh; digunakan untuk membuat elemen memiliki tinggi 100% dari tinggi viewport—yaitu tinggi layar browser yang terlihat oleh pengguna. */
+    height: 100vh;
+    /* layar untuk melihat hasil jadi lebar sekali ke arah bawah */
+    display: flex;
+    /* jadi ditengah ( layar untuk melihat hasil jadi kecil) */
+    flex-direction: column;
+    align-items: center;
+    /* memusatkan elemen secara horizontal */
+    justify-content: center;
+    background: linear-gradient(to right, #f7f9fc, #dbe9f4);
+  
+    }
+
+.container{
+    position: relative;
+    max-width: 300px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 10px 20px 20px;
+    background: #ffffff;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.5);
+}
+
+
+.display{
+    height : 80px;
+    width: 100%;
+    outline: none;
+    text-align: right;
+    margin-bottom: 10px;
+    font-size: 25px;
+    color: #357ABD;
+    pointer-events: none;
+}
+
+.buttons button {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #e1e8f0;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 kolom */
+    gap: 10px;
+}
+
+.buttons button:active {
+    transform: scale(0.95);
+}
+
+
+.operator{
+    color: #4a90e2;
+}
